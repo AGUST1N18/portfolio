@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My technical portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body>
+    <header class="navbar">
+        <nav>
+            <a class="button" href="#about"><strong>About Me</strong></a>
+            <a class="button" href="#education"><strong>Education</strong></a>
+            <a class="button" href="#projects"><strong>Projects</strong></a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <div>
+                <h1>Mauro Duarte</h1>
+                <p class="welcome">Welcome to my portfolio as a <br><strong>Software Developer</strong></p>
+                <p>I am a Computer Engineering student with a strong technical background in software development and agile methodologies. I focus on solving complex problems through the implementation of scalable systems and the efficient use of AI tools for workflow optimization.</p>
+                <button class="cv-button"><a href="https://drive.google.com/file/d/1iqCKHHaBvF9uhSiSzLZjSp3XzL4ZfKl_/view?usp=sharing">View CV</a></button>
+            </div>
+            <img src="assets/profile.jpeg" alt="Profile photo of Mauro Duarte" class="profile-image">
+        </section>
+
+        <section id="education">
+            <h1>Education</h1>
+            <div class="simple-card">
+                <h1>Universidad de Buenos Aires</h1>
+                <h2>Computer Science Engineering</h2>
+                <h3>2023 - Present</h3>
+                <p><strong>Computer Engineering Student</strong> at the University of Buenos Aires (UBA), Argentina.</p>
+                <p>Currently halfway through my degree, I have gained a solid foundation in software development, algorithms, and data structures. I have also participated in various projects that have allowed me to apply my knowledge in real-world scenarios.</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h1>Projects</h1>
+            <div>
+                <article class="card">
+                    <div class="card-body">
+                        <div class="card-info">
+                            <div class="card-header">
+                                <h3>El Crustáceo Cascarudo (FIUBA)</h3>
+                            </div>
+                        
+                            <p>
+                                P2P audio/video communication application implementing RTP and RTCP protocols with a REST server.
+                            </p>
+
+                            <div class="tags">
+                                <span><i class="devicon-rust-original"></i> Rust</span>
+                                <span>Networking</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-links">
+                        <a href="" target="_blank" class="btn btn-primary" hidden>🎮 Demo</a>
+                        <a href="https://github.com/taller-1-fiuba-rust/25C2-el-crustaceo-cascarudo" target="_blank" class="btn btn-secondary">💻 Code</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-body">
+                        <div class="card-info">
+                            <div class="card-header">
+                                <h3>Arkanoid Vanilla</h3>
+                            </div>
+                        
+                            <p>
+                                A clone of the classic arcade game developed entirely in the browser. 
+                                <br><strong>Highlight:</strong> Implementation of a 2D physics engine and collision detection from scratch without using third-party graphics engines.
+                            </p>
+                            
+                            <div class="tags">
+                                <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                                <span><i class="devicon-html5-plain colored"></i> HTML5</span>
+                                <span><i class="devicon-css3-plain colored"></i> CSS3</span>
+                            </div>
+                        </div>
+                        
+                        <div class="card-media">
+                            <video src="./assets/arkanoid.webm" autoplay loop muted playsinline></video>
+                        </div>
+                    </div>
+                    
+                    <div class="card-links">
+                        <a href="https://agust1n18.github.io/Arkanoid/" target="_blank" class="btn btn-primary">🎮 Demo</a>
+                        <a href="https://github.com/AGUST1N18/Arkanoid" target="_blank" class="btn btn-secondary">💻 Code</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-body">                        
+                        <div class="card-info">
+                            <div class="card-header">
+                                <h3>Tetris Vanilla</h3>
+                            </div>
+                            <p>
+                                A clone of the classic arcade game developed entirely in the browser. 
+                                <br><strong>Highlight:</strong> Matrix rotation algorithm and block-by-block collision system.
+                            </p>
+                            <div class="tags">
+                                <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                                <span><i class="devicon-html5-plain colored"></i> HTML5</span>
+                                <span><i class="devicon-css3-plain colored"></i> CSS3</span>
+                            </div>
+                        </div>
+                        <div class="card-media" style="scale: 0.9;">
+                            <video src="./assets/tetris.webm" autoplay loop muted playsinline ></video>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://agust1n18.github.io/Tetris/" target="_blank" class="btn btn-primary">🎮 Demo</a>
+                        <a href="https://github.com/AGUST1N18/Tetris" target="_blank" class="btn btn-secondary">💻 Code</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+<script>
+    document.addEventListener('mousemove', (e) => {
+        document.body.style.setProperty('--x', e.clientX + 'px');
+        document.body.style.setProperty('--y', e.clientY + 'px');
+    });
+</script>
+</html>
