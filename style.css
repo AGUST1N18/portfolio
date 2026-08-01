@@ -13,7 +13,9 @@ body {
     width: 100%;
     min-height: 100vh;
     margin: 0;
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: 'Libertinus Serif', serif;
+    font-weight: 700;
+    font-style: italic;
     color: #2c3e50;
     line-height: 1.6;
     overflow-x: hidden; 
@@ -28,11 +30,10 @@ body::before {
     position: fixed; 
     top: -50%;
     left: -50%;
-    width: 160%;
-    height: 170%;
+    width: 250vmax; 
+    height: 250vmax;
     background: radial-gradient(circle at 40% 40%, #690c17 0%, #2e0813 25%, #0a0204 60%);
-    box-shadow:  0 0 50px #2b437ab6;
-
+    box-shadow: 0 0 50px #2b437ab6;
     z-index: -2;
     animation: rotarFondo 30s linear infinite;
 }
@@ -138,35 +139,83 @@ h1 {
         align-items: flex-start;
     }
 
+    & .about-buttons {
+        display: flex;
+        gap: 15px;
+        margin-top: 25px;
+        flex-wrap: wrap; 
+    }
+
     & .cv-button {
-        display: inline-block;
-        margin-top: 20px;
-        padding: 15px 34px;
-        background-color: #9D0D06;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px; 
+        padding: 12px 24px;
+        background-color: transparent; 
         color: #fff;
         font-weight: 600;
-        border: none;
+        border: 3px solid #9D0D06;
         border-radius: 8px;
+        text-decoration: none;
         cursor: pointer;
         transition: all 0.3s ease;
 
-        & a {
-            color: #fff;
-            text-decoration: none;  
+        &:hover {
+            background: #9D0D06; 
+            transform: translateY(-2px);
+            box-shadow: 0px 6px 15px rgba(157, 13, 6, 0.4); 
+        }
+    }
+
+    & .linkedin-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 24px;
+        background-color: transparent;
+        color: #fff;
+        font-weight: 600;
+        border: 3px solid #0077b5; 
+        border-radius: 8px;
+        text-decoration: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        & i {
+            font-size: 1.2rem;
         }
 
         &:hover {
-            background: #710A04;
+            background: #0077b5;
             transform: translateY(-2px);
-            box-shadow: 0px 6px 15px rgba(230, 156, 152, 0.4);
-        }   
+            box-shadow: 0px 6px 15px rgba(0, 119, 181, 0.4);
+        }
     }
+    & .github-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px; 
+        padding: 12px 24px;
+        background-color: transparent; 
+        color: #fff;
+        font-weight: 600;
+        border: 3px solid #0969DA; 
+        border-radius: 8px;
+        text-decoration: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
 
-    @media (width < 768px){
-        flex-direction: column;   
-        text-align: center;
-        & .about-content {
-            align-items: center;
+        & i {
+            font-size: 1.2rem;
+        }
+
+        &:hover {
+            background: #0969DA; 
+            transform: translateY(-2px);
+            box-shadow: 0px 6px 15px rgba(157, 13, 6, 0.4); 
         }
     }
 }
@@ -229,13 +278,13 @@ h1 {
     overflow: hidden;
     border: 1px solid rgba(255, 255, 255, 0.1);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-}
-
-.card-media video {
-    width: 100%;
-    height: auto;
-    display: block;
-    transition: transform 0.3s ease;
+    
+    & video {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.3s ease;
+    }
 }
 
 .card:hover .card-media video {
@@ -267,10 +316,10 @@ h1 {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 15px;
-}
-
-.card-header h3 {
-    margin-bottom: 0;
+    
+    & h3 {
+        margin-bottom: 0;
+    }
 }
 
 .status-badge {
@@ -288,29 +337,29 @@ h1 {
     flex-wrap: wrap;
     gap: 8px;
     margin: 20px 0;
-}
+    
+    & span {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        padding: 6px 12px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 6px;
+        color: #e2e8f0;
+        transition: background 0.3s ease, transform 0.2s ease;
 
-.tags span {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    padding: 6px 12px;
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 6px;
-    color: #e2e8f0;
-    transition: background 0.3s ease, transform 0.2s ease;
-}
+        &:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+        }
 
-.tags span:hover {
-    background: rgba(255, 255, 255, 0.15);
-    transform: translateY(-2px);
-}
-
-.tags span i {
-    font-size: 1.1rem; 
+        & i {
+            font-size: 1.1rem; 
+        }
+    }
 }
 
 .card-links {
@@ -335,27 +384,72 @@ h1 {
     background: #9D0D06;
     color: #ffffff;
     border: 1px solid #9D0D06;
-}
 
-.btn-primary:hover {
-    background: #710A04;
-    box-shadow: 0 4px 15px rgba(157, 13, 6, 0.4);
-    transform: translateY(-2px);
+    &:hover {
+        background: #710A04;
+        box-shadow: 0 4px 15px rgba(157, 13, 6, 0.4);
+        transform: translateY(-2px);
+    }
 }
 
 .btn-secondary {
     background: transparent;
     color: #ffffff;
     border: 1px solid rgba(255, 255, 255, 0.3);
-}
 
-.btn-secondary:hover {
-    background: rgba(255, 255, 255, 0.1);
-    border-color: #ffffff;
-    transform: translateY(-2px);
+    &:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: #ffffff;
+        transform: translateY(-2px);
+    }
 }
 
 @media (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    .navbar {
+        width: 95%;
+        padding: 10px;
+        
+        & .button {
+            padding: 6px 10px;
+            font-size: 0.9rem;
+        }
+    }
+
+    #about {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+        width: 95%;
+        
+        & .about-content {
+            align-items: center;
+        }
+        
+        & .profile-image {
+            width: 140px;
+            height: 140px;
+        }
+        
+        & .about-buttons {
+            flex-direction: column;
+            width: 100%;
+            gap: 12px;
+        }
+        
+        & .cv-button, 
+        & .linkedin-button {
+            width: 100%;
+        }
+    }
+
+    .card {
+        padding: 25px 15px;
+    }
+    
     .card-body {
         flex-direction: column-reverse;
         gap: 20px;
@@ -377,5 +471,15 @@ h1 {
     
     .tags {
         justify-content: center;
+    }
+
+    .card-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .btn {
+        width: 100%;
+        padding: 12px;
     }
 }
